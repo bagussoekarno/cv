@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bagus Soekarno — HSE &amp; Horticulture Production Engineering</title>
+<meta name="description" content="CV online Bagus Soekarno: Health Safety and Environment, Facility Management, dan Horticulture Production Engineering. Pengalaman 2015–sekarang di PT Barata Indonesia dan PT Mondelez International.">
+<meta name="author" content="Bagus Soekarno">
+<meta property="og:title" content="Bagus Soekarno — HSE &amp; Horticulture Production Engineering">
+<meta property="og:description" content="HSE Coordinator berlatar Teknik Lingkungan: risk assessment, RCA, IFM, dan horticultural production engineering.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231F4D3A'/><text x='50' y='70' font-size='44' font-family='Arial' font-weight='bold' fill='%23F5C86B' text-anchor='middle'>BS</text></svg>">
+<style>
+  :root{
+    --forest:#1f4d3a; --forest-soft:#2d6b52;
+    --amber:#b45309; --amber-soft:#f5c86b;
+    --ink:#17221c; --ink-soft:#3f4f46; --muted:#6d7d74;
+    --line:#dbe2dc; --bg:#f6f5f0; --card:#fff; --chip:#eef3ee;
+    --shadow:0 1px 2px rgba(20,40,30,.05),0 10px 30px -16px rgba(20,40,30,.25);
+    --radius:14px; --maxw:1060px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; font-family:"Segoe UI",Roboto,"Helvetica Neue",Arial,system-ui,sans-serif;
+    font-size:16px; line-height:1.65; color:var(--ink); background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{line-height:1.2;margin:0}
+  a{color:var(--forest-soft);text-decoration:none}
+  a:hover{color:var(--amber);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:4px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+
+  /* ---------- Nav ---------- */
+  .nav{position:sticky;top:0;z-index:50;background:rgba(246,245,240,.93);
+       backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;gap:18px;height:62px}
+  .brand{font-weight:800;font-size:1rem;letter-spacing:.05em;color:var(--ink);
+         white-space:nowrap;text-transform:uppercase}
+  .brand .dot{color:var(--amber)}
+  .nav-links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{font-size:.88rem;font-weight:600;color:var(--ink-soft);
+               padding:8px 11px;border-radius:6px;white-space:nowrap}
+  .nav-links a:hover{background:var(--chip);color:var(--forest);text-decoration:none}
+  .nav-cta{font-size:.88rem;font-weight:700;white-space:nowrap;background:var(--forest);
+           color:#fff;padding:9px 16px;border-radius:6px}
+  .nav-cta:hover{background:var(--forest-soft);color:#fff;text-decoration:none}
+  @media (max-width:780px){ .nav-cta{display:none} }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;
+        background:linear-gradient(140deg,var(--forest) 0%,#245a44 55%,#2d6b52 100%);color:#fff}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(circle at 88% 12%,rgba(245,200,107,.18),transparent 45%),
+               radial-gradient(circle at 10% 92%,rgba(255,255,255,.10),transparent 40%)}
+  .hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1fr 200px;
+           gap:40px;align-items:center;padding:58px 0 40px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;
+           font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+           color:var(--amber-soft)}
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--amber-soft);border-radius:2px}
+  .hero h1{font-size:clamp(2.1rem,5vw,3rem);font-weight:800;letter-spacing:-.01em}
+  .hero .role{margin:14px 0 0;max-width:52ch;font-size:clamp(.98rem,2vw,1.1rem);
+              color:#d7e8dd;font-weight:500}
+  .hero .lede{margin:18px 0 0;max-width:62ch;font-size:.95rem;color:#c9ded1;line-height:1.7}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:26px 0 0;padding:0}
+  .contact a,.contact span{display:inline-flex;align-items:center;gap:7px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;
+    padding:7px 13px;border-radius:999px;font-size:.84rem;line-height:1.4;
+    transition:background .18s ease,transform .18s ease}
+  .contact a:hover,.contact a:focus-visible{background:rgba(255,255,255,.24);
+    text-decoration:none;transform:translateY(-1px);color:#fff}
+  .contact svg{flex:0 0 auto;opacity:.85}
+  .portrait{margin:0;justify-self:end;width:200px}
+  .portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;
+    object-position:center 18%;border-radius:16px;
+    border:3px solid rgba(255,255,255,.85);
+    box-shadow:0 18px 40px -16px rgba(0,0,0,.65);background:rgba(255,255,255,.10)}
+  .portrait-cap{margin:10px 0 0;text-align:center;font-size:.76rem;font-weight:600;
+    letter-spacing:.10em;text-transform:uppercase;color:var(--amber-soft)}
+  .stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);
+         border-top:1px solid rgba(255,255,255,.28)}
+  .stats>div{padding:18px 18px 22px 0;border-right:1px solid rgba(255,255,255,.14)}
+  .stats>div:last-child{border-right:none}
+  .stats b{display:block;font-size:clamp(1.35rem,2.6vw,1.95rem);font-weight:800;
+           color:#fff;font-variant-numeric:tabular-nums}
+  .stats span{font-size:.82rem;color:#bcd5c6}
+
+  /* ---------- Seksi ---------- */
+  section{padding:56px 0 0}
+  .sheet{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);
+         padding-bottom:10px;margin-bottom:30px}
+  .sheet h2{font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:800}
+  .idx{margin-left:auto;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+       font-size:.74rem;letter-spacing:.06em;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+        padding:26px 28px;box-shadow:var(--shadow)}
+
+  /* ---------- Profil ---------- */
+  .two-col{display:grid;grid-template-columns:1.45fr 1fr;gap:40px;align-items:start}
+  .two-col p{margin:0;color:var(--ink-soft);font-size:.98rem}
+  .two-col p+p{margin-top:15px}
+  .two-col .lead{font-size:1.04rem}
+  .facts{margin:0;display:grid;font-size:.93rem;border-top:1px solid var(--ink)}
+  .facts>div{display:grid;grid-template-columns:100px 1fr;gap:14px;padding:11px 0;
+             border-bottom:1px solid var(--line)}
+  .facts dt{color:var(--muted);font-weight:700;font-size:.82rem;padding-top:3px}
+  .facts dd{margin:0;color:var(--ink)}
+
+  /* ---------- Timeline ---------- */
+  .timeline{margin:0;padding:0;list-style:none}
+  .timeline>li{position:relative;padding:0 0 24px 26px;border-left:2px solid var(--line)}
+  .timeline>li:last-child{padding-bottom:2px;border-left-color:transparent}
+  .timeline>li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;
+    border-radius:50%;background:var(--forest);box-shadow:0 0 0 3px var(--bg)}
+  .timeline>li.now::before{background:var(--amber)}
+  .t-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
+          gap:4px 14px}
+  .t-head h3{font-size:1.02rem;font-weight:700}
+  .when{font-size:.78rem;font-weight:700;color:var(--forest);background:var(--chip);
+        border-radius:999px;padding:3px 11px;white-space:nowrap;
+        font-variant-numeric:tabular-nums}
+  .timeline>li.now .when{background:#fdf1dc;color:var(--amber)}
+  .org{margin:3px 0 0;font-size:.9rem;color:var(--muted)}
+  .proj{margin:7px 0 0;font-size:.88rem;color:var(--ink-soft)}
+  .proj b{color:var(--forest);font-weight:700}
+
+  /* ---------- Tag & blok ---------- */
+  .tagrow{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .tagrow li{background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+             font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:999px}
+  .block+.block{margin-top:26px}
+  .block h3{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+            color:var(--muted);margin:0 0 11px}
+
+  /* ---------- Sertifikat ---------- */
+  .plain{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+  .plain li{display:flex;gap:13px;align-items:flex-start;padding:13px 0;
+            border-bottom:1px solid var(--line);font-size:.95rem;color:var(--ink-soft)}
+  .plain li svg{flex:0 0 auto;margin-top:4px;color:var(--amber)}
+
+  /* ---------- Kontak ---------- */
+  .contact-sec{padding:56px 0 56px}
+  .contact-in{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+  .contact-sec h2{font-size:clamp(1.5rem,3.2vw,2rem);font-weight:800}
+  .contact-sec .lede{margin:14px 0 0;max-width:52ch;color:var(--ink-soft);font-size:.97rem}
+  .btn{display:inline-block;margin-top:22px;background:var(--forest);color:#fff;
+       font-weight:700;font-size:.94rem;padding:13px 24px;border-radius:8px}
+  .btn:hover{background:var(--forest-soft);color:#fff;text-decoration:none}
+  .c-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+  .c-list li{display:grid;grid-template-columns:92px 1fr;gap:14px;padding:13px 0;
+             border-bottom:1px solid var(--line);font-size:.95rem}
+  .c-list .k{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+             color:var(--muted);padding-top:2px}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line);padding:24px 0 34px;
+         font-size:.85rem;color:var(--muted)}
+  .foot-in{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+
+  /* ---------- Responsif ---------- */
+  @media (max-width:900px){
+    .two-col,.contact-in{grid-template-columns:1fr;gap:30px}
+    .hero-in{grid-template-columns:1fr;gap:26px;padding:44px 0 34px}
+    .portrait{width:150px;justify-self:start;order:-1}
+    .stats{grid-template-columns:1fr 1fr}
+    .stats>div:nth-child(2){border-right:none}
+  }
+  @media (max-width:620px){
+    .wrap{padding:0 16px}
+    section{padding:44px 0 0}
+    .card{padding:20px 18px}
+    .facts>div{grid-template-columns:1fr;gap:1px}
+    .facts dt{padding-top:0}
+    .t-head{flex-direction:column;gap:4px}
+    .c-list li{grid-template-columns:1fr;gap:2px}
+  }
+
+  /* ---------- Cetak ---------- */
+  @media print{
+    @page{margin:12mm}
+    body{background:#fff;font-size:9.6pt;line-height:1.42}
+    .nav,.contact-sec .btn{display:none!important}
+    .wrap{max-width:none;padding:0}
+    .hero{background:#fff!important;color:#000;border-bottom:2px solid var(--forest)}
+    .hero::after{display:none}
+    .hero-in{grid-template-columns:1fr;padding:0 0 8pt;gap:0}
+    .hero h1{color:var(--forest);font-size:19pt}
+    .hero .role,.hero .lede{color:#333}
+    .eyebrow{color:var(--amber)}
+    .eyebrow::before{background:var(--amber)}
+    .contact{margin-top:8pt;gap:2pt 10pt}
+    .contact a,.contact span{background:transparent;border:0;color:#000;padding:0;
+      font-size:9pt}
+    .stats{border-top:1pt solid #999;margin-top:6pt}
+    .stats b{color:var(--forest);font-size:11pt}
+    .stats span{color:#555;font-size:8pt}
+    section{padding:12pt 0 0}
+    .sheet{margin-bottom:8pt;padding-bottom:3pt;border-bottom-width:1pt}
+    .sheet h2{font-size:12pt}
+    .card{box-shadow:none;border:0;padding:0;break-inside:auto}
+    .timeline>li,.facts>div,.plain li,.tagrow li{break-inside:avoid}
+    .timeline>li{padding-bottom:9pt}
+    .contact-sec{padding:12pt 0 0}
+    footer{padding:8pt 0 0;border-top:1pt solid #ccc}
+    a{color:#000}
+    .proj b{color:#000}
+    .portrait{width:74pt;justify-self:start}
+    .portrait img{border:1pt solid #ccc;box-shadow:none}
+    .portrait-cap{color:#555;font-size:7pt;margin-top:3pt}
+    .hero-in{grid-template-columns:1fr 74pt;gap:14pt;padding:0 0 8pt}
+  }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#atas">Bagus Soekarno<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="#profil">Profil</a>
+      <a href="#pengalaman">Pengalaman</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#sertifikat">Sertifikat</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+    <a class="nav-cta" href="mailto:bagussoekarno1306@email.com">Hubungi</a>
+  </div>
+</nav>
+
+<header class="hero" id="atas">
+  <div class="wrap">
+    <div class="hero-in">
+      <div>
+        <p class="eyebrow">HSE &amp; Horticulture Production</p>
+        <h1>Bagus Soekarno</h1>
+        <p class="role">Health Safety and Environment | Horticulture Production Engineering</p>
+        <p class="lede">
+          Lulusan S1 Teknik Lingkungan dengan pengalaman di bidang HSE, Facility Management,
+          Horticultural Production Engineering, dan Site Operations Coordination.
+        </p>
+        <ul class="contact">
+          <li>
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Surabaya, 13 Juni 1992
+            </span>
+          </li>
+          <li>
+            <a href="tel:+628113452013">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>
+              0811 3452 013
+            </a>
+          </li>
+          <li>
+            <a href="mailto:bagussoekarno1306@email.com">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+              Bagussoekarno1306@Email.com
+            </a>
+          </li>
+        </ul>
+      </div>
+      <figure class="portrait">
+        <img src="bagus-soekarno.jpg" alt="Foto Bagus Soekarno" width="640" height="734">
+        <figcaption class="portrait-cap">Bagus Soekarno</figcaption>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div><b>2015</b><span>mulai berkarier di HSE &amp; operasional</span></div>
+      <div><b>6</b><span>posisi lintas proyek sejak 2015</span></div>
+      <div><b>S1</b><span>Teknik Lingkungan, UPN Veteran Jatim</span></div>
+      <div><b>3</b><span>sertifikasi K3 &amp; lingkungan</span></div>
+    </div>
+  </div>
+</header>
+<main>
+
+  <section id="profil">
+    <div class="wrap">
+      <div class="sheet">
+        <h2>Profil</h2>
+        <span class="idx">01</span>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <p class="lead">
+            Lulusan S1 Teknik Lingkungan dengan pengalaman di bidang HSE, Facility Management,
+            Horticultural Production Engineering, dan Site Operations Coordination.
+            Berpengalaman dalam risk assessment, Root Cause Analysis (RCA), pengelolaan
+            keselamatan kerja, supervisi tim Integrated Facility Management (IFM),
+            preventive maintenance, inventory control, budgeting, PO, GR serta OPEX forecasting.
+          </p>
+          <p>
+            Menguasai Microsoft Office, AutoCAD, teknologi digital agronomi, sistem irigasi
+            INTA serta Netafim. Memiliki kemampuan leadership, analytical thinking, dan
+            problem solving, dengan fokus pada peningkatan keselamatan kerja, efisiensi
+            operasional, serta continuous improvement.
+          </p>
+        </div>
+        <div>
+          <dl class="facts">
+            <div><dt>Nama</dt><dd>Bagus Soekarno</dd></div>
+            <div><dt>Lahir</dt><dd>Surabaya, 13 Juni 1992</dd></div>
+            <div><dt>Pendidikan</dt><dd>S1 Teknik Lingkungan</dd></div>
+            <div><dt>Bidang</dt><dd>HSE &amp; Horticulture Production</dd></div>
+            <div><dt>Telepon</dt><dd><a href="tel:+628113452013">0811 3452 013</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:bagussoekarno1306@email.com">bagussoekarno1306@email.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pengalaman">
+    <div class="wrap">
+      <div class="sheet">
+        <h2>Pengalaman</h2>
+        <span class="idx">02</span>
+      </div>
+      <ol class="timeline">
+
+        <li class="now">
+          <div class="t-head">
+            <h3>Horticulture Production Engineering &amp; HSE Coordinator</h3>
+            <span class="when">Januari 2021 – Sekarang</span>
+          </div>
+          <p class="org">PT Mondelez International</p>
+        </li>
+
+        <li>
+          <div class="t-head">
+            <h3>HSE Coordinator — PCTC Project</h3>
+            <span class="when">September 2019 – Desember 2020</span>
+          </div>
+          <p class="org">PT Mondelez International</p>
+        </li>
+
+        <li>
+          <div class="t-head">
+            <h3>HSE Coordinator — Project Ship Loader</h3>
+            <span class="when">Agustus 2017 – Agustus 2019</span>
+          </div>
+          <p class="org">PT Barata Indonesia</p>
+          <p class="proj">Proyek: <b>PT Petro Kimia Gresik</b></p>
+        </li>
+
+        <li>
+          <div class="t-head">
+            <h3>HSE Officer — Project Piping</h3>
+            <span class="when">Juni 2016 – Agustus 2017</span>
+          </div>
+          <p class="org">PT Barata Indonesia</p>
+          <p class="proj">Proyek: <b>PT Petro Kimia Gresik</b></p>
+        </li>
+
+        <li>
+          <div class="t-head">
+            <h3>Warehouse Administrator — Divisi Konstruksi</h3>
+            <span class="when">Agustus 2015 – Mei 2016</span>
+          </div>
+          <p class="org">PT Barata Indonesia</p>
+        </li>
+
+        <li>
+          <div class="t-head">
+            <h3>SPV Instalasi Pengolahan Air Limbah</h3>
+            <span class="when">Februari 2015 – April 2015</span>
+          </div>
+          <p class="org">PT Wira Inti Nurmala (WIN)</p>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+  <section id="pendidikan">
+    <div class="wrap">
+      <div class="sheet">
+        <h2>Pendidikan</h2>
+        <span class="idx">03</span>
+      </div>
+      <ol class="timeline">
+        <li>
+          <div class="t-head">
+            <h3>Sarjana Teknik Lingkungan</h3>
+            <span class="when">2010 – 2015</span>
+          </div>
+          <p class="org">Universitas Pembangunan Nasional (UPN) Veteran Jawa Timur</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="sertifikat">
+    <div class="wrap">
+      <div class="sheet">
+        <h2>Sertifikat</h2>
+        <span class="idx">04</span>
+      </div>
+      <ul class="plain">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/><path d="m8.2 14.5-1.2 7 5-2.5 5 2.5-1.2-7"/></svg>
+          Ahli K3 Umum
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/><path d="m8.2 14.5-1.2 7 5-2.5 5 2.5-1.2-7"/></svg>
+          First Aider
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z"/><path d="m8.2 14.5-1.2 7 5-2.5 5 2.5-1.2-7"/></svg>
+          Pengolahan Limbah Bahan Berbahaya dan Beracun
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <div class="wrap">
+      <div class="sheet">
+        <h2>Keahlian</h2>
+        <span class="idx">05</span>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <div class="block">
+            <h3>Perangkat &amp; Teknologi</h3>
+            <ul class="tagrow">
+              <li>Microsoft Office</li>
+              <li>AutoCAD</li>
+              <li>Teknologi digital agronomi</li>
+              <li>Sistem irigasi INTA</li>
+              <li>Sistem irigasi Netafim</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h3>HSE &amp; Operasional</h3>
+            <ul class="tagrow">
+              <li>Risk assessment</li>
+              <li>HIRADC</li>
+              <li>HSE Plan</li>
+              <li>Root Cause Analysis (RCA)</li>
+              <li>Preventive maintenance</li>
+              <li>Integrated Facility Management</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="block">
+            <h3>Manajemen &amp; Finansial</h3>
+            <ul class="tagrow">
+              <li>Leadership</li>
+              <li>Manage team</li>
+              <li>Forecasting budget</li>
+              <li>OPEX forecasting</li>
+              <li>Inventory control</li>
+              <li>PO &amp; GR</li>
+            </ul>
+          </div>
+
+          <div class="block">
+            <h3>Analitis</h3>
+            <ul class="tagrow">
+              <li>Analytical thinking</li>
+              <li>Problem solving</li>
+              <li>Continuous improvement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-sec" id="kontak">
+    <div class="wrap">
+      <div class="contact-in">
+        <div>
+          <h2>Mari terhubung.</h2>
+          <p class="lede">
+            Terbuka untuk diskusi seputar HSE, facility management, horticultural production
+            engineering, maupun site operations coordination. Silakan hubungi melalui surel
+            atau telepon.
+          </p>
+          <a class="btn" href="mailto:bagussoekarno1306@email.com">Kirim surel</a>
+        </div>
+        <ul class="c-list">
+          <li><span class="k">Telepon</span><span><a href="tel:+628113452013">0811 3452 013</a></span></li>
+          <li><span class="k">Email</span><span><a href="mailto:bagussoekarno1306@email.com">bagussoekarno1306@email.com</a></span></li>
+          <li><span class="k">Lahir</span><span>Surabaya, 13 Juni 1992</span></li>
+          <li><span class="k">Pendidikan</span><span>S1 Teknik Lingkungan — UPN Veteran Jawa Timur</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>&copy; 2026 Bagus Soekarno</span>
+    <span>CV online — dibuat dari dokumen <em>Bagus Soekarno_CV 2026.docx</em></span>
+  </div>
+</footer>
+
+</body>
+</html>
